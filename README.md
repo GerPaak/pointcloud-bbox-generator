@@ -1,3 +1,5 @@
+**This project has moved** to [laz-bbox-generator](https://github.com/GerPaak/laz-bbox-generator).
+Note: this old version writes EPSG:4326 unless you pass `--crs`.
 # Point Cloud Bounding Box Generator
 
 A Python tool that processes LAS/LAZ point cloud files and generates a shapefile containing the bounding boxes of each file. 
